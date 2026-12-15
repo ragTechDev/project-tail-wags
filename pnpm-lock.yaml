@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@ragtechdev/pixel-engine':
-        specifier: ^0.1.0
-        version: 0.1.0(@ragtechdev/pixel-sprites@0.9.0)
+        specifier: ^0.6.0
+        version: 0.6.0(@ragtechdev/pixel-sprites@0.31.0)
       '@ragtechdev/pixel-sprites':
-        specifier: ^0.9.0
-        version: 0.9.0
+        specifier: ^0.31.0
+        version: 0.31.0
     devDependencies:
       typescript:
         specifier: ^6.0.3
@@ -27,18 +27,18 @@ packages:
   '@oxc-project/types@0.161.0':
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
 
-  '@ragtechdev/pixel-engine@0.1.0':
-    resolution: {integrity: sha512-SDURFfRa5H/yvSrGLWcf6Yt3F/lICzuJEIKAvcDeBIeYK/F7WtXoIf1zlLq1hqqQOM0pXhbqk9SgCpaegc/QbQ==}
+  '@ragtechdev/pixel-engine@0.6.0':
+    resolution: {integrity: sha512-Xs9pUy0uZ076joOx6ol0nevq9uQI4QOfU+6p6RbhK/n3kfivXpKK85jQwo/qREQlIYI3/Pt87BHNOYGPPuRbow==}
     engines: {node: '>=20'}
     peerDependencies:
-      '@ragtechdev/pixel-sprites': '>=0.9.0 <1.0.0'
+      '@ragtechdev/pixel-sprites': '>=0.11.0 <1.0.0'
       react: '>=18'
     peerDependenciesMeta:
       react:
         optional: true
 
-  '@ragtechdev/pixel-sprites@0.9.0':
-    resolution: {integrity: sha512-IgNLo0CFByQ9tikkhwo+6inYr3x7tOVu4wfXyZzx7xMhh3oXNIQMnfOtQEwyKaiIozSRF+ODHmb+Zk38bnsjJg==}
+  '@ragtechdev/pixel-sprites@0.31.0':
+    resolution: {integrity: sha512-DDg3e3p+qiscWUaQhKeeMKsdFmUEiENxrQxyqemMHdSZuLOx17Q3QuxN4hn0BG5LYeth3K5HTZv5vUXvfkK+Qw==}
     engines: {node: '>=20'}
     peerDependencies:
       react: '>=18'
@@ -329,11 +329,11 @@ snapshots:
 
   '@oxc-project/types@0.161.0': {}
 
-  '@ragtechdev/pixel-engine@0.1.0(@ragtechdev/pixel-sprites@0.9.0)':
+  '@ragtechdev/pixel-engine@0.6.0(@ragtechdev/pixel-sprites@0.31.0)':
     dependencies:
-      '@ragtechdev/pixel-sprites': 0.9.0
+      '@ragtechdev/pixel-sprites': 0.31.0
 
-  '@ragtechdev/pixel-sprites@0.9.0': {}
+  '@ragtechdev/pixel-sprites@0.31.0': {}
 
   '@rolldown/binding-android-arm-eabi@1.4.0':
     optional: true
