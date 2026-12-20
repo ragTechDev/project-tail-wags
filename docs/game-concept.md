@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| **Stakeholder** | |
-| **Date** | |
-| **Status** | Draft / In review / Approved |
+| **Stakeholder** | Dorcas |
+| **Date** | 20 Dec 2026 |
+| **Status** | In review |
 
 ---
 
@@ -155,3 +155,4 @@ These apply to every concept and are not up for negotiation without a conversati
 - **Constrained customization only.** Fixed masks and palettes; no user-supplied art, images or code.
 - **Safe gestures only.** Non-contact (wave, sparkle, tip a hat). Nothing contact-based or sexualizable.
 - **Credits.** The game must carry: *Pixel art from pixel-sprites by RAGTECH PTE. LTD., licensed under CC BY 4.0.*
+
