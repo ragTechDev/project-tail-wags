@@ -6,9 +6,9 @@
 
 | | |
 |---|---|
-| **Stakeholder** | |
-| **Date** | |
-| **Status** | Draft / In review / Approved |
+| **Stakeholder** | Dorcas |
+| **Date** | 20 Dec 2026 |
+| **Status** | In review |
 
 ---
 
