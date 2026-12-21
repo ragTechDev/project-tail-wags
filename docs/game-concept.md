@@ -4,6 +4,8 @@
 >
 > This document is the input to the detailed Game Design Document (GDD), which will be written in `docs/` once this is complete.
 
+> **Review note.** Text marked **Proposed:** is a suggestion for the stakeholder to accept, edit or delete. Unmarked text is the stakeholder's own. Proposals do not change the stakeholder's answers.
+
 | | |
 |---|---|
 | **Stakeholder** | Dorcas |
@@ -43,6 +45,8 @@ what makes you feel healthy, happy and safe.
 - **Related interests / games they already play:** stardew valley, it takes two, tamatgotchi
 - **Age range:** 9-40years
 - **Desired ESRB rating:** TBD
+- **Proposed: primary audience.** Pick one to design for first: kids 9+ (learning through play) or adults considering a dog (reflection). The other becomes a secondary audience. "It Takes Two" is co-op: is multiplayer intended, or is it a single-player reference?
+- **Proposed: rating target.** Aim for ESRB E or E10+: gentle tone, no gore or injury, and fear, anger and sadness always followed by a recovery path.
 
 ## 5. Unique Selling Points
 
@@ -51,6 +55,11 @@ what makes you feel healthy, happy and safe.
 1. Teaches about dogs' welfare and behaviour (science backed)
 2. to trigger reflection and inspire change
 3.
+
+- **Proposed:** replace or extend the list with differentiators rather than outcomes:
+  1. *Play as the dog, not the owner.* Players are the one being misread.
+  2. *Learn to read body language by living it.* The dog's ears, tail and posture are the feedback, not a quiz.
+  3. *Every scenario ends with a short "what happened and why" recap, with a source,* so the science is visible.
 
 ## 6. Player Experience and Game POV
 
@@ -63,6 +72,12 @@ what makes you feel healthy, happy and safe.
 - **Target emotions:** fear, anger, uncertainty, happiness, satisfied, and sadness
 - **What keeps them playing:** tbd
 
+**Proposed:**
+- **Setting:** a dog who moves between a rural home and a city, giving two contrasting welfare environments (links to the "country and city" idea in section 7).
+- **Player fantasy:** being understood. The player earns trust by getting people and dogs to read the dog's signals correctly.
+- **What keeps them playing:** new places and scenarios unlocked by quests, a "behaviour journal" that fills in as cues are discovered, and the day-by-day state of the dog's five welfare domains.
+- **Tone:** gentle and casual. Fear, anger and sadness are shown through the dog's body language and always have a recovery path.
+
 ## 7. Visual and Audio Style
 
 *What is the "look and feel" of the game? How does this support the desired player experience? What concept art or reference art can you show to give the feel of the game?*
@@ -73,6 +88,7 @@ what makes you feel healthy, happy and safe.
 - **How it supports the player experience:** different environments and settings affects dogs too
 - **Reference / concept art** (links or images in `docs/references/`):
 - **Art needs the kit does not cover** (new tiles, objects, avatar parts; these would be added to pixel-kit, not this repo):
+- **Proposed: art to check first.** Confirm whether `pixel-sprites` has dog or other animal avatars and enough animation frames for body language (ears, tail, posture, play bow, lunge). If not, list them here as pixel-kit additions. Also add a few reference images to `docs/references/`.
 - **Audio and music style:** light and casual 
 
 ## 8. Game World Fiction
@@ -82,6 +98,11 @@ what makes you feel healthy, happy and safe.
 - **The world:** tbd
 - **Narrative premise** (what the player is told or shown): tbd
 - **Key characters or places:** tbd
+
+**Proposed:**
+- **Narrative premise:** the player's dog starts in one home and later lives in another, in a different environment. Each place shows how people, space and routine affect the dog's wellbeing.
+- **Key characters:** an owner, a child, a neighbour or stranger, and two or three other pets with different temperaments (for example shy, boisterous, protective).
+- **Key places:** a rural home and its surroundings, a city flat, a park, and a vet. Each place maps to doors and unlocks.
 
 ## 9. Platform(s), Technology, and Scope (brief)
 
@@ -95,6 +116,12 @@ what makes you feel healthy, happy and safe.
 - **Time to complete game:** tbd
 - **Major risks:** tbd
 
+**Proposed risks:**
+- Dog and body-language animation may need new art in pixel-kit.
+- Scientific accuracy: name the framework (the Five Domains model) and a vet or behaviourist advisor to review content.
+- Scope creep from covering both country and city.
+- **Suggested first-playable (vertical slice):** one place, one scenario, one dog, one visible welfare meter.
+
 ## 10. Core Loops
 
 *How do game objects and the player's actions form loops? Why is this engaging? How does this support player goals? What emergent results do you expect or hope to see? If F2P, where are the monetization points?*
@@ -106,6 +133,14 @@ what makes you feel healthy, happy and safe.
 - **Emergent results you hope for:**
 - **Monetization points** (if any; otherwise "none"):
 
+**Proposed:**
+- **Moment-to-moment loop:** move, sniff, and respond to a person, dog or object with a bark, wag or play bow. The dog's body language changes in response.
+- **Session loop:** a scenario (for example a child runs up, or a loud truck passes) where the player's choices change the outcome, ending with a short "what happened and why" recap.
+- **Long-term loop:** a day cycle where the five welfare domains (nutrition, environment, health, behaviour, mental state) rise and fall. Completed quests unlock places and fill the behaviour journal.
+- **Why it is engaging:** the player learns by being misread and then getting understood, not by answering questions.
+- **Emergent results you hope for:** players start noticing real dogs' signals and approach them differently.
+- **Monetization points:** none.
+
 ## 11. Objectives and Progression
 
 *How does the player move through the game, literally and figuratively, from tutorial to end? What are their short-term and long-term goals (explicit or implicit)? How do these support the game concept, style, and player fantasy?*
@@ -116,15 +151,19 @@ what makes you feel healthy, happy and safe.
 - **How the player moves through the world** (maps, doors, unlocks):doors and unlocks with some quests.
 - **Ending / completion:** tbd
 
+**Proposed ending:** the player reaches a "PAWfect world" state, with high welfare across all five domains and a complete behaviour journal, followed by a short reflection screen.
+
 ## 12. Game Systems
 
 *What systems are needed to make this game? Which ones are internal (simulation, etc.) and which does the player interact with?*
 
 | System | Internal or player-facing? | Notes |
 |---|---|---|
-| | | |
-| | | |
-| | | |
+| **Proposed:** Five-domain welfare meters | Both | Internal state, shown to the player in a simple form. New engineering, not in the kit. |
+| **Proposed:** Emotion and body-language state | Both | Drives the dog's visible ears, tail and posture. Needs animation art. |
+| **Proposed:** Scenario and quest scripting | Internal | Triggers events, tracks choices and unlocks doors. |
+| **Proposed:** Dialogue and recap screens | Player-facing | Short "what happened and why" text with a source. |
+| **Proposed:** Behaviour journal | Player-facing | Fills in as cues are discovered. Saved between sessions. |
 
 *Pixel Kit already provides: game loop, input, camera, walking, doors, scenes. Mark anything you need beyond those.*
 
@@ -146,7 +185,20 @@ what makes you feel healthy, happy and safe.
 - **Physics / combat / other rules:** tbd
 - **Primary UX sketch** (image in `docs/references/`): tbd
 
+**Proposed:**
+- **Action / Feedback:** the dog's body language changes immediately when the player barks, wags or play-bows.
+- **Short-term cognitive:** read a person's or dog's signals and pick a response.
+- **Long-term cognitive:** learn the five domains and recognise cues across scenarios.
+- **Emotional:** empathy, from being misread and then understood.
+- **Social:** interactions with people and other pets of different temperaments.
+- **Cultural:** how people treat and approach dogs.
+
 ---
+
+## Open questions for the stakeholder
+
+- **Lunge and contact.** The tutorial includes a lunge, and the game has interactions with people and other dogs. The guardrails allow non-contact gestures only. How should a lunge or any physical interaction be shown? One option: an animation that stops short of contact, with the dog's discomfort shown rather than any harm.
+- **Tone.** Fear, anger and sadness are target emotions, but the audience starts at 9 and the audio is "light and casual". Is the proposed approach (gentle tone, always a recovery path) acceptable?
 
 ## Guardrails from the project
 
